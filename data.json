@@ -1,37 +1,14 @@
 {
- "bijgewerkt": "09-12-2026 23:08",
+ "bijgewerkt": "10-12-2026 00:08",
  "venster_uren": 2,
  "beste_dag": "2026-12-12",
  "dagen": [
   {
-   "datum": "2026-12-09",
-   "label": "Vandaag",
-   "venster": null,
-   "niveau": 1,
-   "uren": {
-    "7": 0,
-    "8": 0,
-    "9": 0,
-    "10": 0,
-    "11": 0,
-    "12": 0,
-    "13": 0,
-    "14": 0,
-    "15": 0,
-    "16": 0,
-    "17": 0,
-    "18": 0,
-    "19": 0,
-    "20": 0
-   },
-   "onzeker": false
-  },
-  {
    "datum": "2026-12-10",
-   "label": "Morgen",
+   "label": "Vandaag",
    "venster": {
-    "start": "13:00",
-    "eind": "15:00"
+    "start": "12:00",
+    "eind": "14:00"
    },
    "niveau": 2,
    "uren": {
@@ -54,19 +31,16 @@
   },
   {
    "datum": "2026-12-11",
-   "label": "vr 11 dec",
-   "venster": {
-    "start": "12:00",
-    "eind": "14:00"
-   },
-   "niveau": 2,
+   "label": "Morgen",
+   "venster": null,
+   "niveau": 1,
    "uren": {
     "7": 1,
     "8": 1,
     "9": 1,
     "10": 1,
     "11": 1,
-    "12": 2,
+    "12": 1,
     "13": 2,
     "14": 1,
     "15": 1,
@@ -128,7 +102,7 @@
     "19": 1,
     "20": 1
    },
-   "onzeker": true
+   "onzeker": false
   },
   {
    "datum": "2026-12-14",
