@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "24-12-2026 08:08",
+ "bijgewerkt": "24-12-2026 09:08",
  "venster_uren": 2,
  "beste_dag": "2026-12-30",
  "dagen": [
@@ -7,13 +7,13 @@
    "datum": "2026-12-24",
    "label": "Vandaag",
    "venster": {
-    "start": "11:00",
-    "eind": "13:00"
+    "start": "12:00",
+    "eind": "14:00"
    },
    "niveau": 2,
    "uren": {
     "7": 0,
-    "8": 1,
+    "8": 0,
     "9": 1,
     "10": 1,
     "11": 2,
