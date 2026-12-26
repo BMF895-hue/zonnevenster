@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "26-12-2026 06:08",
+ "bijgewerkt": "26-12-2026 07:08",
  "venster_uren": 2,
  "beste_dag": "2026-12-27",
  "dagen": [
@@ -30,8 +30,8 @@
    "datum": "2026-12-27",
    "label": "Morgen",
    "venster": {
-    "start": "12:00",
-    "eind": "14:00"
+    "start": "11:00",
+    "eind": "13:00"
    },
    "niveau": 3,
    "uren": {
@@ -56,15 +56,15 @@
    "datum": "2026-12-28",
    "label": "ma 28 dec",
    "venster": {
-    "start": "12:00",
-    "eind": "14:00"
+    "start": "11:00",
+    "eind": "13:00"
    },
    "niveau": 3,
    "uren": {
     "7": 1,
     "8": 1,
     "9": 1,
-    "10": 2,
+    "10": 1,
     "11": 2,
     "12": 3,
     "13": 2,
